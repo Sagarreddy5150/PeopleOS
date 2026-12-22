@@ -1,0 +1,41 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Databases and generated data
+data/*.sqlite3*
+data/chroma/
+data/logs/
+data/backups/
+data/uploads/
+
+# Development tools
+.vscode/
+.idea/
+.opencode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+
+/tsconfig.tsbuildinfo
+
+
+# Local databases, uploaded documents, backups and logs
+data/
